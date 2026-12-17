@@ -37,7 +37,6 @@ img { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; border: 0; background: none; color: inherit; cursor: pointer; }
 
-/* Grain overlay for exclusive print feel */
 body::before {
   content: '';
   position: fixed; inset: 0;
@@ -47,7 +46,6 @@ body::before {
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
-/* Progress */
 #bar {
   position: fixed; top: 0; right: 0; height: 2px; width: 100%;
   transform: scaleX(0); transform-origin: right;
@@ -55,7 +53,6 @@ body::before {
   z-index: 400; pointer-events: none;
 }
 
-/* Nav — minimal */
 .nav {
   position: fixed; top: 0; inset-inline: 0; z-index: 300;
   display: flex; align-items: center; justify-content: space-between;
@@ -97,7 +94,6 @@ body::before {
 .nav-wa:hover { transform: translateY(-2px); }
 .nav-wa svg { width: 15px; height: 15px; }
 
-/* ========== INTRO (full bleed statement) ========== */
 .intro {
   min-height: 100svh;
   display: grid;
@@ -197,8 +193,6 @@ body::before {
   50% { transform: translateX(-50%) scaleY(.6); opacity: .3; }
 }
 
-/* ========== JOURNEY (the exclusive core) ========== */
-/* Sticky split: image pins, text steps scroll through */
 .journey {
   position: relative;
   background: var(--paper);
@@ -301,7 +295,6 @@ body::before {
   color: var(--mute);
 }
 
-/* ========== PROOF STRIP ========== */
 .proof {
   background: var(--ink);
   color: var(--paper);
@@ -324,7 +317,7 @@ body::before {
   opacity: .65;
 }
 
-/* ========== PACKAGES — exclusive dual panel ========== */
+
 .packages {
   padding: 100px 6vw;
   background: var(--sand);
@@ -428,7 +421,6 @@ body::before {
 }
 .pkg-card .btn { width: 100%; }
 
-/* ========== VOICES ========== */
 .voices {
   padding: 100px 6vw;
   background: var(--paper);
@@ -493,7 +485,6 @@ body::before {
   opacity: .7;
 }
 
-/* ========== CLOSE ========== */
 .close {
   min-height: 70vh;
   display: grid;
@@ -533,7 +524,6 @@ body::before {
   justify-content: center;
 }
 
-/* Footer */
 footer {
   padding: 28px 6vw 88px;
   text-align: center;
@@ -545,7 +535,6 @@ footer {
 footer a { color: var(--paper); font-weight: 600; margin: 0 6px; }
 footer a:hover { color: var(--gold); }
 
-/* Floating WA */
 .fwa {
   position: fixed;
   bottom: calc(68px + env(safe-area-inset-bottom));
@@ -562,7 +551,6 @@ footer a:hover { color: var(--gold); }
 .fwa:hover { transform: scale(1.08); }
 .fwa svg { width: 24px; height: 24px; }
 
-/* Demo */
 .demo {
   position: fixed; bottom: 0; inset-inline: 0; z-index: 360;
   background: #0A0806;
@@ -583,7 +571,6 @@ footer a:hover { color: var(--gold); }
   width: 28px; height: 28px; opacity: .65;
 }
 
-/* Responsive */
 @media (max-width: 900px) {
   .journey-track { grid-template-columns: 1fr; }
   .journey-visual {
@@ -628,7 +615,6 @@ footer a:hover { color: var(--gold); }
   </div>
 </nav>
 
-<!-- INTRO -->
 <section class="intro" id="top">
   <div class="intro-bg"></div>
   <div class="intro-inner">
@@ -643,7 +629,6 @@ footer a:hover { color: var(--gold); }
   <div class="scroll-line" aria-hidden="true"></div>
 </section>
 
-<!-- JOURNEY — exclusive sticky storytelling -->
 <section class="journey" id="journey">
   <div class="journey-head">
     <div class="label">رحلتك معنا</div>
@@ -696,7 +681,6 @@ footer a:hover { color: var(--gold); }
   </div>
 </section>
 
-<!-- PROOF -->
 <section class="proof">
   <div class="proof-item"><b>4.6</b><span>تقييم الضيوف</span></div>
   <div class="proof-item"><b>857+</b><span>مراجعة Google</span></div>
@@ -704,7 +688,6 @@ footer a:hover { color: var(--gold); }
   <div class="proof-item"><b>24/7</b><span>خدمة مستمرة</span></div>
 </section>
 
-<!-- PACKAGES -->
 <section class="packages" id="packages">
   <div class="pkg-head">
     <div class="label">الباقات</div>
@@ -742,7 +725,6 @@ footer a:hover { color: var(--gold); }
   </div>
 </section>
 
-<!-- VOICES -->
 <section class="voices" id="reviews">
   <div class="voices-head">
     <div class="label">التقييمات</div>
@@ -827,13 +809,11 @@ footer a:hover { color: var(--gold); }
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 
-  /* Intro ready */
   const intro = $('.intro');
   requestAnimationFrame(() => {
     requestAnimationFrame(() => intro.classList.add('ready'));
   });
 
-  /* Progress + nav */
   const nav = $('#nav');
   const bar = $('#bar');
   const introH = () => intro.offsetHeight;
@@ -850,7 +830,6 @@ footer a:hover { color: var(--gold); }
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  /* Journey: sticky image swaps with active step */
   const steps = $$('#jSteps .step');
   const imgs = $$('#jVisual img');
 
@@ -885,7 +864,6 @@ footer a:hover { color: var(--gold); }
   }, { passive: true });
   updateJourney();
 
-  /* Smooth anchors */
   $$('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
       const id = a.getAttribute('href');
@@ -898,7 +876,6 @@ footer a:hover { color: var(--gold); }
     });
   });
 
-  /* Demo */
   const demo = $('#demo');
   try {
     if (localStorage.getItem('brant_exclusive') === '1') demo.classList.add('hid');
