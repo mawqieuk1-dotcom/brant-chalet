@@ -35,7 +35,6 @@ button { font: inherit; cursor: pointer; border: 0; color: inherit; background: 
 img { display: block; max-width: 100%; }
 :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 
-/* Header */
 header {
   position: fixed; top: 0; inset-inline: 0; z-index: 50;
   display: flex; justify-content: space-between; align-items: center;
@@ -54,7 +53,6 @@ header {
 .wb:hover { transform: scale(1.05); }
 .wb svg { width: 18px; height: 18px; flex-shrink: 0; }
 
-/* Giant kinetic words */
 .big {
   position: absolute; inset-inline: 0; top: 50%;
   text-align: center;
@@ -70,7 +68,6 @@ header {
   opacity: .92;
 }
 
-/* Scenes shared */
 .scene, .hero {
   min-height: 100svh;
   position: relative;
@@ -80,7 +77,6 @@ header {
   overflow: hidden;
 }
 
-/* Hero */
 .hero { text-align: center; justify-items: center; }
 .hero p {
   position: relative; z-index: 3;
@@ -97,7 +93,6 @@ header {
   border: 2px solid currentColor;
 }
 
-/* Floating circular photos on hero */
 .pl {
   position: absolute; border-radius: 50%; object-fit: cover;
   border: 8px solid #fff;
@@ -117,7 +112,6 @@ header {
 .p2 { width: clamp(180px, 28vw, 380px); top: 18%; inset-inline-end: 4%; --k: -22; --s: .08; --r: -.03; }
 .p3 { width: clamp(110px, 16vw, 220px); bottom: 8%; inset-inline-start: 34%; --k: 16; --s: -.18; --r: .05; }
 
-/* Content scenes */
 .scene {
   grid-template-columns: 1fr 1fr;
   gap: 5vw;
@@ -170,7 +164,6 @@ header {
 }
 .lnk:hover { opacity: .7; }
 
-/* Stats strip */
 .stats {
   min-height: auto;
   padding: 70px 6vw;
@@ -189,7 +182,6 @@ header {
 }
 .stat-lbl { font-size: .9rem; margin-top: 6px; opacity: .8; font-weight: 500; }
 
-/* Packages */
 .pk {
   min-height: 100svh;
   padding: 110px 6vw 100px;
@@ -241,7 +233,6 @@ header {
 }
 .pk .wb { position: relative; z-index: 2; }
 
-/* Reviews mini */
 .reviews {
   min-height: auto;
   padding: 90px 6vw 100px;
@@ -275,7 +266,6 @@ header {
 .rv-stars { color: var(--accent); letter-spacing: 2px; font-size: .95rem; margin-bottom: 12px; }
 .rv-text { font-size: .92rem; opacity: .9; line-height: 1.75; }
 
-/* Location / CTA final */
 .final {
   min-height: 80svh;
   padding: 100px 6vw;
@@ -308,7 +298,6 @@ header {
   position: relative; z-index: 2;
 }
 
-/* Footer */
 .ft {
   padding: 28px 6vw 120px;
   text-align: center;
@@ -317,7 +306,6 @@ header {
 }
 .ft a { font-weight: 700; margin: 0 8px; }
 
-/* Demo bar */
 .demo {
   position: fixed; bottom: 0; inset-inline: 0; z-index: 60;
   background: #1d1a16; color: #fff;
@@ -336,7 +324,6 @@ header {
   width: 34px; height: 34px; color: #fff; font-size: 1.15rem;
 }
 
-/* Responsive */
 @media (max-width: 900px) {
   .scene {
     grid-template-columns: 1fr;
@@ -381,7 +368,6 @@ header {
   </a>
 </header>
 
-<!-- HERO -->
 <section class="hero" id="top" data-bg="#FFF3DC" data-ink="#1d1a16">
   <div class="big" aria-hidden="true">برانت</div>
   <img class="pl p1" src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80" alt="مسبح خاص" width="300" height="300">
@@ -394,10 +380,8 @@ header {
   </div>
 </section>
 
-<!-- DYNAMIC SCENES -->
 <div id="scenes"></div>
 
-<!-- STATS -->
 <section class="stats" data-bg="#1d1a16" data-ink="#FFF3DC">
   <div class="big" aria-hidden="true">٤.٦</div>
   <div class="stat-item">
@@ -418,7 +402,6 @@ header {
   </div>
 </section>
 
-<!-- PACKAGES -->
 <section class="pk" id="packages" data-bg="#1d1a16" data-ink="#FFF3DC">
   <div class="big" aria-hidden="true">باقة</div>
   <h2>اختر باقتك</h2>
@@ -431,7 +414,6 @@ header {
   <a class="wb" id="pb" style="background:#F5A623;color:#1d1a16" target="_blank" rel="noopener" href="#">احجز هذه الباقة</a>
 </section>
 
-<!-- REVIEWS -->
 <section class="reviews" data-bg="#E8452C" data-ink="#fff">
   <div class="big" aria-hidden="true">آراء</div>
   <div class="reviews-inner">
@@ -456,7 +438,6 @@ header {
   </div>
 </section>
 
-<!-- FINAL CTA -->
 <section class="final" data-bg="#2E9E6B" data-ink="#fff">
   <div class="big" aria-hidden="true">احجز</div>
   <h2>جاهز للتجربة؟</h2>
@@ -480,7 +461,6 @@ header {
   <p style="margin-top:14px;opacity:.55">© 2026 شاليهات برانت · موقع تجريبي للعرض</p>
 </footer>
 
-<!-- Demo bar — رقمك لطلب النسخة الخاصة -->
 <div class="demo" id="demo">
   <span>تصميم تجريبي للعرض</span>
   <a target="_blank" rel="noopener" href="https://wa.me/966507652943?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%86%D8%B3%D8%AE%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%D8%A9%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B4%D8%A7%D9%84%D9%8A%D9%87%D8%A7%D8%AA%20%D8%A8%D8%B1%D8%A7%D9%86%D8%AA">طلب النسخة الكاملة · 0507652943</a>
@@ -493,7 +473,6 @@ header {
 
   var U = 'https://images.unsplash.com/';
 
-  /* ---- Scenes data (scrollytelling chapters) ---- */
   var data = [
     {
       w: 'المسبح',
@@ -566,7 +545,6 @@ header {
     );
   }).join('');
 
-  /* ---- Color morph on scroll ---- */
   var B = document.body;
   var tracked = [].slice.call(document.querySelectorAll('[data-bg]'));
   var headerWb = document.getElementById('hw');
@@ -583,7 +561,6 @@ header {
           headerWb.style.background = ink;
           headerWb.style.color = bg;
         }
-        // theme-color for mobile browser chrome
         var meta = document.querySelector('meta[name="theme-color"]');
         if (meta) meta.setAttribute('content', bg);
       });
@@ -591,7 +568,6 @@ header {
     tracked.forEach(function (s) { io.observe(s); });
   }
 
-  /* ---- Parallax + kinetic words ---- */
   var sc = [].slice.call(document.querySelectorAll('.scene'));
   var hero = document.querySelector('.hero');
   var raf = 0;
@@ -616,7 +592,6 @@ header {
   addEventListener('resize', tick);
   tick();
 
-  /* Hero mouse parallax */
   if (hero) {
     hero.addEventListener('pointermove', function (e) {
       hero.style.setProperty('--mx', ((e.clientX / innerWidth - 0.5) * 2).toFixed(3));
@@ -624,7 +599,6 @@ header {
     });
   }
 
-  /* ---- Packages toggle ---- */
   var pk = {
     half: {
       n: 'نصف يوم (4 ساعات)',
@@ -660,7 +634,6 @@ header {
   });
   setPk('half');
 
-  /* ---- Demo bar ---- */
   var st = {
     g: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
     s: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
