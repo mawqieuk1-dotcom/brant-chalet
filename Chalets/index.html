@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>معرض القوالب | شاليهات برانت</title>
+<meta name="description" content="خمسة قوالب احترافية لموقع شاليهات برانت في الرياض. عاين كل قالب مباشرة واختر الأنسب لك.">
+<meta name="theme-color" content="#121715">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23121715'/%3E%3Ctext x='50' y='72' font-size='60' text-anchor='middle' fill='%23C9A961' font-family='Georgia'%3Eب%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#121715; --panel:#1A211E; --line:rgba(237,230,216,.12);
+  --text:#EDE6D8; --muted:#A39F92; --gold:#C9A961; --wa:#25D366;
+  --h:'Aref Ruqaa',serif; --b:'IBM Plex Sans Arabic',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--b);background:var(--bg);color:var(--text);line-height:1.8;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+header{padding:20px 0;padding-top:max(20px,env(safe-area-inset-top))}
+header .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font:1.6rem/1 var(--h);color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 24px;border-radius:50px;font-weight:600;font-size:.95rem;transition:transform .25s,background .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn.wa{background:var(--wa);color:#06210f}
+.btn.gold{background:var(--gold);color:#1a1409}
+.btn.ghost{border:1px solid var(--line);color:var(--text)}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+
+.intro{padding:56px 0 48px;max-width:760px}
+.intro h1{font:700 clamp(2.6rem,7vw,5rem)/1.25 var(--h);margin-bottom:20px}
+.intro p{color:var(--muted);font-size:1.1rem;max-width:56ch}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.facts span{border:1px solid var(--line);border-radius:50px;padding:6px 16px;font-size:.88rem;color:var(--muted)}
+
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;padding-bottom:80px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.card.feat{grid-column:1/-1;flex-direction:row;align-items:stretch}
+.card.feat .thumb{flex:1.35}
+.card.feat .info{flex:1;justify-content:center}
+
+.thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0c100e;display:block}
+.thumb iframe{position:absolute;top:0;inset-inline-start:0;width:1280px;height:800px;border:0;transform-origin:top left;pointer-events:none}
+html[dir=rtl] .thumb iframe{inset-inline-start:auto;left:0}
+.thumb::after{content:"معاينة مباشرة";position:absolute;inset:0;display:grid;place-items:center;font-weight:600;color:#fff;background:rgba(10,14,12,.55);opacity:0;transition:opacity .3s}
+.thumb:hover::after,.thumb:focus-visible::after{opacity:1}
+
+.info{padding:26px 28px 28px;display:flex;flex-direction:column;gap:10px}
+.top{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:.9rem}
+.top b{color:var(--gold);font-weight:600}
+.badge{background:var(--gold);color:#1a1409;border-radius:50px;padding:1px 12px;font-size:.8rem;font-weight:600}
+.info h2{font:700 1.9rem/1.4 var(--h)}
+.info p{color:var(--muted);font-size:.98rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}
+.tags span{font-size:.82rem;border:1px solid var(--line);border-radius:50px;padding:2px 12px;color:var(--text)}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+
+.cta{border-top:1px solid var(--line);padding:56px 0 calc(56px + env(safe-area-inset-bottom));text-align:center}
+.cta h3{font:700 2rem/1.4 var(--h);margin-bottom:10px}
+.cta p{color:var(--muted);margin-bottom:24px}
+
+@media (max-width:860px){
+  .grid{grid-template-columns:1fr}
+  .card.feat{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#">برانت</a>
+    <a class="btn wa" href="https://wa.me/966507652943?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AA%D8%AE%D8%B5%D9%8A%D8%B5%20%D9%82%D8%A7%D9%84%D8%A8" target="_blank" rel="noopener">واتساب</a>
+  </div>
+</header>
+
+<main>
+  <section class="wrap intro">
+    <h1>اختر تصميم شاليهات برانت</h1>
+    <p>خمسة قوالب لنفس الشاليهات في الزهراء، الرياض. كل قالب بشخصية مختلفة وعلى صفحة مستقلة، وما تشوفه في المعاينة هو الموقع نفسه.</p>
+    <div class="facts">
+      <span>كل قالب يعمل بشكل مستقل</span>
+      <span>مناسب للجوال والكمبيوتر</span>
+      <span>الحجز عبر واتساب</span>
+    </div>
+  </section>
+
+  <section class="wrap grid" id="templates" aria-label="القوالب المتاحة">
+
+    <article class="card feat">
+      <a class="thumb" href="template-5.html" aria-label="معاينة القالب الخامس"><iframe src="template-5.html" title="معاينة القالب الخامس" loading="lazy" tabindex="-1"></iframe></a>
+      <div class="info">
+        <div class="top"><b>قالب 5</b><span>Complete Suite</span><span class="badge">الأكثر تكاملاً</span></div>
+        <h2>الموقع الكامل</h2>
+        <p>أوسع القوالب: خدمات ومرافق، قصة المكان، معرض صور يُفتح بحجم كبير، نموذج حجز وخريطة. يدعم العربي والإنجليزي والوضع الليلي.</p>
+        <div class="tags"><span>عربي / English</span><span>وضع ليلي</span><span>معرض صور</span><span>خريطة</span></div>
+        <div class="act"><a class="btn gold" href="template-5.html">معاينة مباشرة</a><a class="btn ghost" href="template-5.html" target="_blank" rel="noopener">فتح في تبويب جديد</a></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="template-4.html" aria-label="معاينة القالب الرابع"><iframe src="template-4.html" title="معاينة القالب الرابع" loading="lazy" tabindex="-1"></iframe></a>
+      <div class="info">
+        <div class="top"><b>قالب 4</b><span>Classic Navy</span></div>
+        <h2>الأناقة الكلاسيكية</h2>
+        <p>كحلي عميق مع ذهبي هادئ، وشريط متحرك وبطاقات تقييم عائمة. يحتوي على نموذج حجز وخريطة الموقع.</p>
+        <div class="tags"><span>كحلي وذهبي</span><span>نموذج حجز</span><span>خريطة</span></div>
+        <div class="act"><a class="btn gold" href="template-4.html">معاينة مباشرة</a><a class="btn ghost" href="template-4.html" target="_blank" rel="noopener">تبويب جديد</a></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="template-3.html" aria-label="معاينة القالب الثالث"><iframe src="template-3.html" title="معاينة القالب الثالث" loading="lazy" tabindex="-1"></iframe></a>
+      <div class="info">
+        <div class="top"><b>قالب 3</b><span>Editorial Journey</span></div>
+        <h2>رحلة اليوم</h2>
+        <p>يبدأ بصفحة داكنة ثم ينتقل لورق دافئ، ويروي الإقامة من الوصول إلى المغادرة. أسلوب مجلات فاخر بملمس حبيبي خفيف.</p>
+        <div class="tags"><span>سرد قصصي</span><span>ورقي دافئ</span><span>أقل ازدحاماً</span></div>
+        <div class="act"><a class="btn gold" href="template-3.html">معاينة مباشرة</a><a class="btn ghost" href="template-3.html" target="_blank" rel="noopener">تبويب جديد</a></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="template-2.html" aria-label="معاينة القالب الثاني"><iframe src="template-2.html" title="معاينة القالب الثاني" loading="lazy" tabindex="-1"></iframe></a>
+      <div class="info">
+        <div class="top"><b>قالب 2</b><span>Midnight Gold</span></div>
+        <h2>ذهب الليل</h2>
+        <p>خلفية ليلية بعنوان ذهبي كبير، وبطاقات زجاجية تعرض التقييم وعدد المراجعات، مع شريط تقدّم أثناء التمرير.</p>
+        <div class="tags"><span>ليلي</span><span>زجاجي</span><span>تقييمات</span></div>
+        <div class="act"><a class="btn gold" href="template-2.html">معاينة مباشرة</a><a class="btn ghost" href="template-2.html" target="_blank" rel="noopener">تبويب جديد</a></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="template-1.html" aria-label="معاينة القالب الأول"><iframe src="template-1.html" title="معاينة القالب الأول" loading="lazy" tabindex="-1"></iframe></a>
+      <div class="info">
+        <div class="top"><b>قالب 1</b><span>Kinetic Type</span></div>
+        <h2>الحروف الكبيرة</h2>
+        <p>كلمة «برانت» بحجم الشاشة، وتتبدل ألوان الخلفية مع كل قسم أثناء التمرير. جريء، خفيف، وأقرب لموقع حملة.</p>
+        <div class="tags"><span>خط ضخم</span><span>ألوان متغيرة</span><span>أخف القوالب</span></div>
+        <div class="act"><a class="btn gold" href="template-1.html">معاينة مباشرة</a><a class="btn ghost" href="template-1.html" target="_blank" rel="noopener">تبويب جديد</a></div>
+      </div>
+    </article>
+
+  </section>
+</main>
+
+<footer class="cta">
+  <div class="wrap">
+    <h3>وجدت القالب المناسب؟</h3>
+    <p>كل التفاصيل قابلة للتعديل. للاستفسار أو طلب تخصيص، تواصل معنا مباشرة.</p>
+    <a class="btn wa" href="https://wa.me/966507652943?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AA%D8%AE%D8%B5%D9%8A%D8%B5%20%D9%82%D8%A7%D9%84%D8%A8" target="_blank" rel="noopener">تواصل عبر واتساب · 0507652943</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var W=1280;
+  function fit(){
+    document.querySelectorAll('.thumb').forEach(function(t){
+      var f=t.querySelector('iframe');
+      f.style.transform='scale('+(t.clientWidth/W)+')';
+    });
+  }
+  fit();
+  addEventListener('resize',fit);
+  if(window.ResizeObserver){var ro=new ResizeObserver(fit);document.querySelectorAll('.thumb').forEach(function(t){ro.observe(t)});}
+})();
+</script>
+</body>
+</html>
