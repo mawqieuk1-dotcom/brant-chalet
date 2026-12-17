@@ -44,7 +44,6 @@ a { color: inherit; text-decoration: none; }
 button { font: inherit; border: 0; background: none; color: inherit; cursor: pointer; }
 ul { list-style: none; }
 
-/* Progress */
 #prog {
   position: fixed; top: 0; right: 0; height: 2.5px; width: 100%;
   transform: scaleX(0); transform-origin: right;
@@ -52,7 +51,6 @@ ul { list-style: none; }
   z-index: 300; pointer-events: none;
 }
 
-/* Nav */
 .nav {
   position: fixed; top: 0; inset-inline: 0; z-index: 200;
   display: flex; align-items: center; justify-content: space-between;
@@ -124,7 +122,6 @@ ul { list-style: none; }
 .mnav a { padding: 8px 20px; transition: color .25s; }
 .mnav a:hover { color: var(--gold); }
 
-/* Hero */
 .hero {
   min-height: 100svh;
   position: relative;
@@ -221,7 +218,6 @@ ul { list-style: none; }
   color: var(--muted);
 }
 
-/* Floating chips */
 .chip {
   position: absolute; z-index: 3;
   display: flex; align-items: center; gap: 10px;
@@ -247,7 +243,6 @@ ul { list-style: none; }
   50% { transform: translateY(-11px); }
 }
 
-/* Scroll hint */
 .scroll-hint {
   position: absolute; bottom: 28px; left: 50%;
   transform: translateX(-50%);
@@ -270,7 +265,6 @@ ul { list-style: none; }
   100% { transform: scaleY(0); transform-origin: bottom; }
 }
 
-/* Marquee */
 .marq {
   background: var(--surface);
   border-block: 1px solid var(--line);
@@ -295,7 +289,6 @@ ul { list-style: none; }
   to { transform: translateX(-50%); }
 }
 
-/* Sections */
 .sec {
   padding: clamp(70px, 10vw, 110px) 6vw;
   position: relative;
@@ -316,7 +309,6 @@ ul { list-style: none; }
 .sec-head h2 em { font-style: normal; color: var(--gold); }
 .sec-head p { color: var(--muted); font-size: 1rem; }
 
-/* Reveal */
 .reveal {
   opacity: 0;
   transform: translateY(40px);
@@ -327,7 +319,6 @@ ul { list-style: none; }
 .reveal-d2 { transition-delay: .2s; }
 .reveal-d3 { transition-delay: .3s; }
 
-/* Bento */
 .bento {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
@@ -397,7 +388,6 @@ ul { list-style: none; }
 }
 .bento-text p { color: var(--muted); font-size: .9rem; }
 
-/* Why */
 .why-row {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -434,7 +424,6 @@ ul { list-style: none; }
 }
 .why-card p { font-size: .82rem; color: var(--muted); }
 
-/* Packages */
 .pkg-wrap { max-width: 780px; margin: 0 auto; }
 .pkg-switch {
   display: flex; justify-content: center; gap: 4px;
@@ -507,7 +496,6 @@ ul { list-style: none; }
   font-size: .85rem;
 }
 
-/* Reviews */
 .rv-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -549,7 +537,6 @@ ul { list-style: none; }
   font-size: .72rem; color: var(--gold); opacity: .6;
 }
 
-/* Location mini */
 .loc-bar {
   max-width: 900px;
   margin: 0 auto;
@@ -591,7 +578,6 @@ ul { list-style: none; }
 .loc-item b { display: block; font-size: .9rem; }
 .loc-item span { font-size: .82rem; color: var(--muted); }
 
-/* Final */
 .final {
   text-align: center;
   padding: clamp(80px, 12vw, 130px) 6vw;
@@ -631,7 +617,6 @@ ul { list-style: none; }
   position: relative;
 }
 
-/* Footer */
 footer {
   padding: 26px 6vw 86px;
   text-align: center;
@@ -642,7 +627,6 @@ footer {
 footer a { color: var(--text); font-weight: 600; margin: 0 6px; }
 footer a:hover { color: var(--gold); }
 
-/* Floating WA */
 .fwa {
   position: fixed;
   bottom: calc(70px + env(safe-area-inset-bottom));
@@ -659,7 +643,6 @@ footer a:hover { color: var(--gold); }
 .fwa:hover { transform: scale(1.08); }
 .fwa svg { width: 26px; height: 26px; }
 
-/* Demo */
 .demo {
   position: fixed; bottom: 0; inset-inline: 0; z-index: 150;
   background: #03060C;
@@ -680,7 +663,6 @@ footer a:hover { color: var(--gold); }
   width: 28px; height: 28px; opacity: .65;
 }
 
-/* Responsive */
 @media (max-width: 960px) {
   .nav-links { display: none; }
   .burger { display: grid; }
@@ -735,7 +717,6 @@ footer a:hover { color: var(--gold); }
   <a href="https://wa.me/966501008555" target="_blank" rel="noopener" style="color:var(--gold)">احجز واتساب</a>
 </div>
 
-<!-- HERO -->
 <section class="hero" id="top">
   <div class="hero-media" id="heroMedia"></div>
   <div class="hero-veil"></div>
@@ -768,7 +749,6 @@ footer a:hover { color: var(--gold); }
   </div>
 </section>
 
-<!-- MARQUEE -->
 <div class="marq" aria-hidden="true">
   <div class="marq-track">
     <span>خصوصية تامة</span><em>◆</em>
@@ -786,7 +766,6 @@ footer a:hover { color: var(--gold); }
   </div>
 </div>
 
-<!-- EXPERIENCE BENTO -->
 <section class="sec" id="experience">
   <div class="sec-head reveal">
     <div class="kicker">التجربة</div>
@@ -841,7 +820,6 @@ footer a:hover { color: var(--gold); }
   </div>
 </section>
 
-<!-- WHY -->
 <section class="sec" style="padding-top:20px">
   <div class="sec-head reveal">
     <div class="kicker">لماذا برانت</div>
@@ -871,7 +849,6 @@ footer a:hover { color: var(--gold); }
   </div>
 </section>
 
-<!-- PACKAGES -->
 <section class="sec" id="packages">
   <div class="sec-head reveal">
     <div class="kicker">الباقات</div>
@@ -892,7 +869,6 @@ footer a:hover { color: var(--gold); }
   </div>
 </section>
 
-<!-- REVIEWS -->
 <section class="sec" id="reviews">
   <div class="sec-head reveal">
     <div class="kicker">التقييمات</div>
@@ -936,7 +912,6 @@ footer a:hover { color: var(--gold); }
   </div>
 </section>
 
-<!-- LOCATION -->
 <section class="sec" id="location">
   <div class="sec-head reveal">
     <div class="kicker">الموقع</div>
@@ -963,7 +938,6 @@ footer a:hover { color: var(--gold); }
   </div>
 </section>
 
-<!-- FINAL -->
 <section class="final">
   <h2 class="reveal">جاهز للحجز؟</h2>
   <p class="reveal reveal-d1">الزهراء، الرياض · مفتوح 24 ساعة · خصوصية تامة</p>
@@ -1003,7 +977,6 @@ footer a:hover { color: var(--gold); }
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 
-  /* Progress + Nav */
   const nav = $('#nav');
   const prog = $('#prog');
   const hero = $('.hero');
@@ -1017,12 +990,10 @@ footer a:hover { color: var(--gold); }
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  /* Hero ready */
   requestAnimationFrame(() => {
     requestAnimationFrame(() => hero.classList.add('ready'));
   });
 
-  /* Mild parallax on hero media */
   let ticking = false;
   addEventListener('scroll', () => {
     if (ticking) return;
@@ -1035,14 +1006,12 @@ footer a:hover { color: var(--gold); }
     });
   }, { passive: true });
 
-  /* Mobile nav */
   const mnav = $('#mnav');
   const burger = $('#burger');
   burger.addEventListener('click', () => mnav.classList.toggle('open'));
   $$('#mnav a').forEach(a => a.addEventListener('click', () => mnav.classList.remove('open')));
   document.addEventListener('keydown', e => { if (e.key === 'Escape') mnav.classList.remove('open'); });
 
-  /* Reveal on scroll */
   const io = new IntersectionObserver((entries) => {
     entries.forEach(e => {
       if (e.isIntersecting) {
@@ -1053,7 +1022,6 @@ footer a:hover { color: var(--gold); }
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
   $$('.reveal').forEach(el => io.observe(el));
 
-  /* Packages */
   const data = {
     half: {
       name: 'نصف يوم (4 ساعات)',
@@ -1080,7 +1048,6 @@ footer a:hover { color: var(--gold); }
   $$('.pkg-switch button').forEach(b => b.addEventListener('click', () => setPkg(b.dataset.k)));
   setPkg('half');
 
-  /* Smooth anchors */
   $$('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
       const id = a.getAttribute('href');
@@ -1093,7 +1060,6 @@ footer a:hover { color: var(--gold); }
     });
   });
 
-  /* Demo */
   const demo = $('#demo');
   try { if (localStorage.getItem('brant_cine_pro') === '1') demo.classList.add('hid'); } catch {}
   $('#dx').onclick = () => {
