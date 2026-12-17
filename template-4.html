@@ -22,7 +22,6 @@
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip;max-width:100%;width:100%}
 body{font-family:var(--b);background:var(--cream);color:var(--ink);line-height:1.7;overflow-x:clip;max-width:100%;width:100%;min-height:100vh;position:relative}
 img{max-width:100%;display:block}a{text-decoration:none;color:inherit}button{font-family:inherit;cursor:pointer;border:none;background:none}ul{list-style:none}
-/* Sections must not expand page width */
 section,.marq,.gal,.story,.hero,.foot{max-width:100%;overflow-x:clip}
 ::selection{background:var(--gold);color:var(--navy-d)}
 .ico{width:22px;height:22px;flex-shrink:0}
@@ -31,7 +30,6 @@ section{position:relative}
 .pad{padding:clamp(70px,10vw,110px) 0}
 #bar{position:fixed;top:0;right:0;height:3px;width:100%;transform:scaleX(0);transform-origin:right;background:linear-gradient(270deg,var(--gold),var(--turq));z-index:10000}
 
-/* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:clamp(12px,1.5vw,15px) clamp(22px,3vw,32px);border-radius:50px;font-family:var(--a);font-size:clamp(.9rem,2.5vw,1rem);font-weight:700;transition:transform .3s,box-shadow .3s,background .3s,color .3s;white-space:nowrap;min-height:44px}
 .btn .ico{width:20px;height:20px}
 .btn-wa{background:#25D366;color:#fff;box-shadow:0 8px 24px rgba(37,211,102,.35)}
@@ -42,7 +40,6 @@ section{position:relative}
 .btn-line:hover{background:var(--gold);color:var(--navy-d);transform:translateY(-3px)}
 .btn-block{width:100%}
 
-/* nav */
 .nav{position:fixed;top:0;inset-inline:0;height:clamp(64px,10vw,76px);z-index:9999;display:flex;align-items:center;color:#fff;transition:background .4s,box-shadow .4s,height .4s;padding-top:env(safe-area-inset-top)}
 .nav.solid{background:rgba(11,26,51,.92);backdrop-filter:blur(14px);box-shadow:0 4px 24px rgba(0,0,0,.25);height:clamp(56px,9vw,64px)}
 .nav-in{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,24px)}
@@ -60,7 +57,6 @@ section{position:relative}
 .mnav a{padding:8px 16px;border-radius:12px;transition:background .3s}
 .mnav a:hover{background:rgba(201,169,97,.15)}
 
-/* hero */
 .hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;color:#fff;background:var(--navy-d);padding-top:env(safe-area-inset-top)}
 .hero-bg{position:absolute;inset:-10% 0;background:url('https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1800&q=80') center/cover;will-change:transform}
 .hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,26,51,.65),rgba(11,26,51,.45) 40%,rgba(11,26,51,.95))}
@@ -89,12 +85,10 @@ section{position:relative}
 .scroll-hint i{width:1px;height:clamp(30px,5vh,46px);background:linear-gradient(var(--gold),transparent);animation:drop 1.8s infinite}
 @keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 
-/* marquee */
 .marq{background:var(--navy-d);color:var(--gold-l);overflow:hidden;padding:clamp(12px,2vw,20px) 0;direction:ltr;border-block:1px solid rgba(201,169,97,.25)}
 .marq-t{display:flex;gap:clamp(24px,4vw,44px);width:max-content;font-family:var(--h);font-size:clamp(1rem,3vw,1.5rem);white-space:nowrap}
 .marq-t em{font-style:normal;opacity:.5;font-size:clamp(.7rem,2vw,.9rem)}
 
-/* headings */
 .sh{text-align:center;margin-bottom:clamp(34px,6vh,60px);padding:0 8px}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--a);font-size:clamp(.7rem,2vw,.85rem);font-weight:700;letter-spacing:2px;color:var(--gold);margin-bottom:10px}
 .eyebrow::before,.eyebrow::after{content:'';width:clamp(20px,4vw,32px);height:1px;background:var(--gold)}
@@ -102,7 +96,6 @@ section{position:relative}
 .st span{color:var(--gold)}
 .sub{max-width:600px;margin:10px auto 0;color:var(--ink2);font-size:clamp(.9rem,2.5vw,1.05rem)}
 
-/* STORY (pinned) */
 .story{height:100vh;height:100svh;background:var(--navy-d);color:#fff;overflow:hidden}
 .scene{position:absolute;inset:0;display:flex;align-items:center}
 .scene-img{position:absolute;inset:0;overflow:hidden}
@@ -118,7 +111,6 @@ section{position:relative}
 .story-top{position:absolute;z-index:5;top:clamp(70px,10vh,96px);inset-inline:0;text-align:center}
 .story-top .eyebrow{color:var(--gold-l)}
 
-/* about */
 .about{background:var(--cream);overflow:hidden}
 .about-g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,72px);align-items:center}
 .about-vis{position:relative;height:clamp(340px,50vw,560px)}
@@ -134,7 +126,6 @@ section{position:relative}
 .stars{display:flex;color:var(--gold)}.stars .ico{width:clamp(16px,2.5vw,20px);height:clamp(16px,2.5vw,20px)}
 .rate small{color:var(--ink2);font-size:clamp(.7rem,1.8vw,.85rem)}
 
-/* why */
 .why{background:var(--alt)}
 .why-g{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,22px)}
 .why-c{position:relative;background:#fff;border-radius:24px;padding:clamp(24px,4vw,36px) clamp(18px,3vw,26px);box-shadow:var(--sh);overflow:hidden;transition:transform .35s}
@@ -144,7 +135,6 @@ section{position:relative}
 .why-c h3{font-family:var(--h);font-size:clamp(1.1rem,3vw,1.4rem);margin-bottom:8px}
 .why-c p{color:var(--ink2);font-size:clamp(.85rem,2vw,.95rem)}
 
-/* gallery (horizontal pin) */
 .gal{background:var(--navy-d);color:#fff;overflow:hidden;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;direction:ltr}
 .gal .container{direction:rtl}
 .gal .sh{margin-bottom:clamp(20px,3vh,34px)}.gal .sub{color:#cfd6e4}
@@ -153,7 +143,6 @@ section{position:relative}
 .gi img{width:100%;height:100%;max-width:none;object-fit:cover;will-change:transform}
 .gi span{position:absolute;bottom:0;inset-inline:0;padding:clamp(40px,8vh,60px) clamp(16px,3vw,24px) clamp(16px,3vw,22px);background:linear-gradient(transparent,rgba(11,26,51,.9));font-family:var(--h);font-size:clamp(1.1rem,3vw,1.6rem);direction:rtl}
 
-/* packages */
 .pk{background:var(--cream)}
 .cd{display:flex;align-items:center;justify-content:center;gap:clamp(12px,2vw,22px);flex-wrap:wrap;background:#fff;border-radius:22px;padding:clamp(14px,2vw,18px) clamp(16px,3vw,28px);box-shadow:var(--sh);max-width:640px;margin:0 auto clamp(30px,5vh,54px);font-family:var(--a);font-weight:700;font-size:clamp(.85rem,2.5vw,1rem)}
 .cd-t{display:flex;gap:clamp(6px,1vw,10px);direction:ltr}
@@ -174,7 +163,6 @@ section{position:relative}
 .pk-f .ico{width:18px;height:18px;color:var(--turq)}
 .feat .btn-gold{width:100%}
 
-/* reviews */
 .rv{background:var(--alt)}
 .rv-g{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.5vw,24px)}
 .rv-c{background:#fff;border-radius:24px;padding:clamp(20px,3vw,30px);box-shadow:var(--sh)}
@@ -186,7 +174,6 @@ section{position:relative}
 .rv-c small{display:block;margin-top:clamp(10px,1.5vw,16px);color:var(--gold-d);font-family:var(--a);font-weight:600;font-size:clamp(.7rem,1.8vw,.85rem)}
 .rv-cta{text-align:center;margin-top:clamp(28px,4vh,44px)}
 
-/* booking */
 .bk{background:linear-gradient(160deg,var(--navy-d),var(--navy));color:#fff}
 .bk .st{color:#fff}.bk .sub{color:#cfd6e4}
 .bk-g{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(22px,4vw,40px);align-items:start}
@@ -212,7 +199,6 @@ section{position:relative}
 .modal-c .mi{width:clamp(56px,10vw,70px);height:clamp(56px,10vw,70px);border-radius:50%;margin:0 auto clamp(12px,2vw,18px);display:grid;place-items:center;background:var(--turq);color:#fff}
 .modal-c h3{font-family:var(--h);font-size:clamp(1.3rem,4vw,1.8rem);margin-bottom:8px}.modal-c p{color:var(--ink2);margin-bottom:clamp(14px,2vw,22px);font-size:clamp(.85rem,2vw,1rem)}
 
-/* location */
 .loc{background:var(--cream)}
 .loc-g{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(18px,3vw,30px)}
 .map{border-radius:28px;overflow:hidden;box-shadow:var(--sh);min-height:clamp(280px,50vw,420px)}
@@ -222,7 +208,6 @@ section{position:relative}
 .li i{width:clamp(38px,6vw,46px);height:clamp(38px,6vw,46px);border-radius:14px;display:grid;place-items:center;background:rgba(201,169,97,.16);color:var(--gold-d);flex-shrink:0}
 .li b{display:block;font-family:var(--a);font-size:clamp(.85rem,2vw,1rem)}.li span{color:var(--ink2);font-size:clamp(.8rem,2vw,.95rem)}
 
-/* footer */
 .foot{background:var(--navy-d);color:#cfd6e4;padding:clamp(44px,7vh,70px) 0 clamp(18px,3vh,26px);padding-bottom:calc(clamp(18px,3vh,26px) + env(safe-area-inset-bottom))}
 .foot-g{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:clamp(24px,4vw,44px);padding-bottom:clamp(24px,4vh,40px);border-bottom:1px solid rgba(201,169,97,.2)}
 .foot .logo{color:#fff;margin-bottom:clamp(10px,1.5vw,16px)}
@@ -236,7 +221,6 @@ section{position:relative}
 .fwa{position:fixed;bottom:clamp(16px,3vh,24px);left:clamp(12px,3vw,24px);z-index:9990;width:clamp(50px,8vw,60px);height:clamp(50px,8vw,60px);border-radius:50%;display:grid;place-items:center;background:#25D366;color:#fff;box-shadow:0 10px 30px rgba(37,211,102,.5);bottom:calc(clamp(16px,3vh,24px) + env(safe-area-inset-bottom))}
 .fwa .ico{width:clamp(24px,4vw,30px);height:clamp(24px,4vw,30px)}
 
-/* ===== RESPONSIVE — no horizontal scroll on any device ===== */
 @media(max-width:1200px){
   .why-g{grid-template-columns:repeat(2,1fr)}
   .gal-t{padding:0 5%}
@@ -252,7 +236,6 @@ section{position:relative}
   .foot-g{grid-template-columns:1fr}
   .scroll-hint{display:none}
 
-  /* STORY: stack vertically (no absolute pin on mobile) */
   .story{height:auto !important;min-height:0 !important;overflow:hidden;padding:0}
   .story-top{position:relative;top:auto;padding:48px 16px 12px}
   .story-hud{display:none}
@@ -268,7 +251,6 @@ section{position:relative}
   }
   .scene + .scene{border-top:1px solid rgba(201,169,97,.15)}
 
-  /* GALLERY: swipe strip, never expands page width */
   .gal{height:auto !important;min-height:0 !important;padding:56px 0 48px;overflow:hidden}
   .gal-t{
     display:flex;width:100% !important;max-width:100% !important;
@@ -393,7 +375,6 @@ section{position:relative}
  <symbol id="i-tt" viewBox="0 0 24 24"><path fill="currentColor" d="M16.5 3c.3 1.7 1.4 3.1 3 3.6v2.6c-1.1-.1-2.2-.4-3.2-.9v6.4c0 3-2.4 5.3-5.3 5.3S5.7 17.7 5.7 14.7c0-2.9 2.3-5.3 5.2-5.3.3 0 .6 0 .9.1v2.7c-.3-.1-.6-.2-.9-.2-1.4 0-2.6 1.2-2.6 2.6s1.2 2.6 2.6 2.6 2.6-1.2 2.6-2.6V3h2.9z"/></symbol>
 </svg>
 
-<!-- NAV -->
 <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
  <div class="nav-in">
   <a href="#home" class="logo" aria-label="شاليهات برانت"><div class="logo-mark">ب</div><div><span class="logo-main">شاليهات برانت</span><span class="logo-sub">BRANT CHALETS · RIYADH</span></div></a>
@@ -407,7 +388,6 @@ section{position:relative}
  <a href="#home">الرئيسية</a><a href="#story">المرافق</a><a href="#gallery">المعرض</a><a href="#packages">الباقات</a><a href="#reviews">التقييمات</a><a href="#location">الموقع</a><a href="#booking">احجز الآن</a>
 </div>
 
-<!-- HERO -->
 <section class="hero" id="home">
  <div class="hero-bg" id="heroBg"></div>
  <div class="fcard fc1" id="fc1"><svg class="ico"><use href="#i-star"/></svg><div><b>4.6 / 5</b><small>تقييم الضيوف</small></div></div>
@@ -433,7 +413,6 @@ section{position:relative}
 
 <div class="marq" aria-hidden="true"><div class="marq-t" id="marq"></div></div>
 
-<!-- STORY: pinned scrollytelling (services) -->
 <section class="story" id="story">
  <div class="story-top"><div class="eyebrow">مرافقنا</div></div>
  <div class="scene"><div class="scene-img"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1600&q=80" alt="مسابح خاصة"></div><div class="scene-tx"><div class="scene-n">01</div><h3>مسابح خاصة</h3><p>مسابح نظيفة وآمنة داخل كل شاليه، مع صيانة دورية لضمان أفضل تجربة.</p></div></div>
@@ -445,7 +424,6 @@ section{position:relative}
  <div class="story-hud"><span id="sCount">01 / 06</span><div class="story-trk"><div class="story-fill" id="sFill"></div></div></div>
 </section>
 
-<!-- ABOUT -->
 <section class="about pad" id="about">
  <div class="container about-g">
   <div class="about-vis">
@@ -466,7 +444,6 @@ section{position:relative}
  </div>
 </section>
 
-<!-- WHY -->
 <section class="why pad" id="why">
  <div class="container">
   <div class="sh"><div class="eyebrow">لماذا نحن</div><h2 class="st">ما يميز <span>برانت</span></h2><p class="sub">مبادئ نلتزم بها من أجل راحتك، مستخلصة من آراء ضيوفنا الحقيقية.</p></div>
@@ -479,13 +456,11 @@ section{position:relative}
  </div>
 </section>
 
-<!-- GALLERY: horizontal pinned scroll -->
 <section class="gal" id="gallery">
  <div class="container"><div class="sh"><div class="eyebrow">المعرض</div><h2 class="st">معرض <span style="color:var(--gold)">الشاليهات</span></h2><p class="sub">لمحة عن الفخامة والراحة التي تنتظرك في شاليهات برانت.</p></div></div>
  <div class="gal-t" id="galT"></div>
 </section>
 
-<!-- PACKAGES -->
 <section class="pk pad" id="packages">
  <div class="container">
   <div class="sh"><div class="eyebrow">الباقات</div><h2 class="st">اختر <span>باقتك</span></h2><p class="sub">عروض حصرية لفترة محدودة — احجز الآن واستمتع بأفضل الأسعار.</p></div>
@@ -512,7 +487,6 @@ section{position:relative}
  </div>
 </section>
 
-<!-- REVIEWS -->
 <section class="rv pad" id="reviews">
  <div class="container">
   <div class="sh"><div class="eyebrow">التقييمات</div><h2 class="st">آراء <span>ضيوفنا</span></h2><p class="sub">نفتخر بثقة ضيوفنا — هذه بعض مراجعاتهم الحقيقية على Google Maps.</p></div>
@@ -525,7 +499,6 @@ section{position:relative}
  </div>
 </section>
 
-<!-- BOOKING -->
 <section class="bk pad" id="booking">
  <div class="container">
   <div class="sh"><div class="eyebrow">الحجز</div><h2 class="st">احجز <span>إقامتك</span></h2><p class="sub">املأ النموذج وسنتواصل معك عبر واتساب لتأكيد الحجز.</p></div>
@@ -561,7 +534,6 @@ section{position:relative}
 
 <div class="modal" id="modal" role="dialog" aria-modal="true"><div class="modal-c"><div class="mi"><svg class="ico"><use href="#i-check"/></svg></div><h3>تم استلام طلبك!</h3><p>سيتم تحويلك إلى واتساب لتأكيد الحجز. شكراً لاختيارك شاليهات برانت.</p><button class="btn btn-gold btn-block" id="mClose">حسناً، شكراً</button></div></div>
 
-<!-- LOCATION -->
 <section class="loc pad" id="location">
  <div class="container">
   <div class="sh"><div class="eyebrow">الموقع</div><h2 class="st">موقع <span>الشاليهات</span></h2><p class="sub">نحن في قلب حي الزهراء بالرياض — سهل الوصول وقريب من كل شيء.</p></div>
@@ -598,7 +570,6 @@ section{position:relative}
 (function(){
 const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
 
-/* ---------- DATA ---------- */
 const gallery=[
  {src:'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1000&q=80',t:'شاليه فاخر'},
  {src:'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000&q=80',t:'مسبح خاص'},
@@ -610,17 +581,14 @@ const gallery=[
 const marqueeItems=['خصوصية تامة','مسابح خاصة','ألعاب مائية','نظافة استثنائية','موقع مميز','حجز سريع'];
 const twText='خصوصية تامة · مسابح خاصة · ألعاب مائية · نظافة استثنائية · جلسات فاخرة';
 
-/* ---------- BUILD DOM ---------- */
 $('#galT').innerHTML=gallery.map(g=>`<figure class="gi"><img src="${g.src}" alt="${g.t}" loading="lazy"><span>${g.t}</span></figure>`).join('');
 $('#marq').innerHTML=[...marqueeItems,...marqueeItems,...marqueeItems].map(t=>`<span>${t}</span><em>◆</em>`).join('');
 
-/* ---------- NAV / MENU ---------- */
 const nav=$('#nav'),mnav=$('#mnav');
 $('#burger').onclick=()=>mnav.classList.toggle('open');
 $$('#mnav a').forEach(a=>a.addEventListener('click',()=>mnav.classList.remove('open')));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')mnav.classList.remove('open')});
 
-/* ---------- TYPEWRITER ---------- */
 (function(){const el=$('#tw');let i=0,del=false;
  (function tick(){el.textContent=twText.slice(0,i);
   if(!del&&i<twText.length){i++;setTimeout(tick,55)}
@@ -629,7 +597,6 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')mnav.classList.remov
   else{del=false;setTimeout(tick,500)}})();
 })();
 
-/* ---------- COUNTDOWN ---------- */
 const end=new Date();end.setDate(end.getDate()+3);end.setHours(end.getHours()+12);
 function cd(){let d=Math.max(0,end-Date.now());
  const p=n=>String(n).padStart(2,'0');
@@ -637,7 +604,6 @@ function cd(){let d=Math.max(0,end-Date.now());
  $('#cdM').textContent=p(Math.floor(d%36e5/6e4));$('#cdS').textContent=p(Math.floor(d%6e4/1e3));}
 setInterval(cd,1000);cd();
 
-/* ---------- BOOKING ---------- */
 const arr=$('#arr'),dep=$('#dep');
 function mins(){const t=new Date().toISOString().split('T')[0];arr.min=t;dep.min=arr.value||t}
 mins();
@@ -662,7 +628,6 @@ $('#bkForm').addEventListener('submit',e=>{
 $('#mClose').onclick=()=>$('#modal').classList.remove('open');
 $('#modal').addEventListener('click',e=>{if(e.target.id==='modal')e.target.classList.remove('open')});
 
-/* ---------- SMOOTH ANCHORS ---------- */
 $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
  const id=a.getAttribute('href');if(id.length<2)return;const t=$(id);if(!t)return;
  e.preventDefault();
@@ -670,22 +635,15 @@ $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
  window.scrollTo({top:y,behavior:'smooth'});
 }));
 
-/* ======================================================
-   SCROLLYTELLING  (GSAP + ScrollTrigger)
-   DISABLED ON MOBILE / TABLET (<=980px) TO PREVENT
-   HORIZONTAL OVERFLOW ON iPHONE
-   ====================================================== */
 if(!window.gsap||!window.ScrollTrigger){return}
 if(matchMedia('(max-width:980px)').matches){return}
 gsap.registerPlugin(ScrollTrigger);
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(reduce){return}
 
-/* progress bar + nav state */
 gsap.to('#bar',{scaleX:1,ease:'none',scrollTrigger:{trigger:document.body,start:'top top',end:'bottom bottom',scrub:.3}});
 ScrollTrigger.create({start:80,onUpdate:s=>nav.classList.toggle('solid',s.scroll()>80)});
 
-/* HERO: intro + parallax layers */
 const intro=gsap.timeline({defaults:{ease:'power4.out'}});
 intro.from('.hero h1 .w',{yPercent:110,duration:1.2,stagger:.15})
      .from('.h-in',{y:40,opacity:0,duration:.9,stagger:.12},'-=.7')
@@ -696,19 +654,16 @@ gsap.to('#fc1',{y:-170,ease:'none',scrollTrigger:{trigger:'#home',start:'top top
 gsap.to('#fc2',{y:-90,ease:'none',scrollTrigger:{trigger:'#home',start:'top top',end:'bottom top',scrub:true}});
 gsap.to('.scroll-hint',{opacity:0,scrollTrigger:{trigger:'#home',start:'top top',end:'15% top',scrub:true}});
 
-/* COUNT-UP numbers */
 $$('[data-count]').forEach(el=>{
  const to=parseFloat(el.dataset.count),dec=+(el.dataset.dec||0),suf=el.dataset.suf||'',o={v:0};
  gsap.to(o,{v:to,duration:1.8,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 92%',once:true},
   onUpdate:()=>el.textContent=o.v.toFixed(dec)+suf});
 });
 
-/* MARQUEE driven by scroll direction */
 const mq=$('#marq');
 const mqTween=gsap.to(mq,{xPercent:-33.33,duration:22,ease:'none',repeat:-1});
 ScrollTrigger.create({onUpdate:s=>{mqTween.timeScale(s.direction===1?1:-1)}});
 
-/* STORY: pinned scenes cross-fading with Ken-Burns + text reveal */
 const scenes=$$('.scene'),N=scenes.length;
 gsap.set(scenes,{autoAlpha:0});gsap.set(scenes[0],{autoAlpha:1});
 const tl=gsap.timeline({defaults:{ease:'none'},scrollTrigger:{
@@ -724,13 +679,11 @@ scenes.forEach((s,i)=>{
  tl.fromTo(img,{scale:1.25,xPercent:3},{scale:1,xPercent:0,duration:1.1},i>0?'<':0);
 });
 
-/* ABOUT: parallax images moving at different speeds */
 gsap.fromTo('#pA',{yPercent:-9},{yPercent:9,ease:'none',scrollTrigger:{trigger:'.about-vis',start:'top bottom',end:'bottom top',scrub:true}});
 gsap.fromTo('#pB',{yPercent:12},{yPercent:-12,ease:'none',scrollTrigger:{trigger:'.about-vis',start:'top bottom',end:'bottom top',scrub:true}});
 gsap.from('.ai-acc',{x:60,y:40,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:'.about-vis',start:'top 70%'}});
 gsap.from('.about-tx > *',{y:50,opacity:0,duration:.9,stagger:.12,ease:'power3.out',scrollTrigger:{trigger:'.about-tx',start:'top 78%'}});
 
-/* generic reveals */
 $$('.sh').forEach(h=>gsap.from(h.children,{y:50,opacity:0,duration:.9,stagger:.12,ease:'power3.out',scrollTrigger:{trigger:h,start:'top 85%'}}));
 gsap.from('.why-c',{y:80,opacity:0,rotate:2,duration:.9,stagger:.14,ease:'power3.out',scrollTrigger:{trigger:'.why-g',start:'top 80%'}});
 gsap.from('.cd',{scale:.85,opacity:0,duration:.8,ease:'back.out(1.6)',scrollTrigger:{trigger:'.cd',start:'top 88%'}});
@@ -742,7 +695,6 @@ gsap.from('.map',{clipPath:'inset(0 0 100% 0)',duration:1.2,ease:'power3.inOut',
 gsap.from('.loc-card',{x:-50,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:'.loc-g',start:'top 80%'}});
 gsap.from('.foot-g > div',{y:40,opacity:0,duration:.8,stagger:.15,scrollTrigger:{trigger:'.foot',start:'top 85%'}});
 
-/* GALLERY: pinned horizontal scroll + inner parallax */
 const track=$('#galT');
 const gx=()=>-(track.scrollWidth-innerWidth);
 const hs=gsap.to(track,{x:()=>gx(),ease:'none',scrollTrigger:{trigger:'#gallery',start:'top top',end:()=>'+='+Math.abs(gx()),pin:true,scrub:.6,anticipatePin:1,invalidateOnRefresh:true}});
@@ -750,7 +702,6 @@ $$('.gi').forEach(fig=>gsap.fromTo($('img',fig),{x:'-12%'},{x:'12%',ease:'none',
  scrollTrigger:{trigger:fig,containerAnimation:hs,start:'left right',end:'right left',scrub:true}}));
 gsap.from('.gi',{scale:.85,opacity:0,stagger:.1,duration:.9,ease:'power3.out',scrollTrigger:{trigger:'#gallery',start:'top 70%'}});
 
-/* refresh once images are in */
 addEventListener('load',()=>ScrollTrigger.refresh());
 })();
 </script>
