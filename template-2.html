@@ -663,22 +663,79 @@ footer a:hover { color: var(--gold); }
   width: 28px; height: 28px; opacity: .65;
 }
 
+@media (max-width: 1100px) {
+  .bento { gap: 10px; }
+  .b1 { min-height: 280px; }
+  .why-row { gap: 10px; }
+}
+
 @media (max-width: 960px) {
   .nav-links { display: none; }
   .burger { display: grid; }
-  .b1, .b2, .b3, .b4, .b5, .b6 { grid-column: span 12; min-height: 230px; }
+  .b1, .b2, .b3, .b4, .b5, .b6 { grid-column: span 12; min-height: 220px; }
   .why-row { grid-template-columns: repeat(2, 1fr); }
-  .rv-grid { grid-template-columns: 1fr; max-width: 400px; }
+  .rv-grid { grid-template-columns: 1fr; max-width: 420px; margin-inline: auto; }
   .loc-bar { grid-template-columns: 1fr; }
   .chip { display: none; }
+  .hero h1 { font-size: clamp(2.2rem, 7vw, 3.8rem); }
+  .sec { padding: clamp(60px, 8vw, 90px) 5vw; }
+  .pkg-price { font-size: clamp(3.5rem, 14vw, 6rem); }
 }
+
+@media (max-width: 720px) {
+  .hero { padding: 0 5vw 7vh; place-items: end start; }
+  .hero-content { max-width: 100%; padding-top: 100px; }
+  .hero-meta { gap: 18px; }
+  .meta-item b { font-size: 1.4rem; }
+  .bento-card .n { font-size: 1.6rem; }
+  .bento-card h3 { font-size: 1.15rem; }
+  .sec-head h2 { font-size: clamp(1.6rem, 5.5vw, 2.4rem); }
+  .pkg-switch { width: 100%; max-width: 340px; }
+  .pkg-switch button { flex: 1; padding: 10px 12px; font-size: .82rem; }
+}
+
 @media (max-width: 560px) {
-  .nav { padding-inline: 14px; }
-  .why-row { grid-template-columns: 1fr; }
-  .hero-meta { gap: 16px; }
-  .bento { gap: 10px; }
-  .fwa { left: 14px; bottom: calc(64px + env(safe-area-inset-bottom)); width: 48px; height: 48px; }
+  .nav { padding-inline: 12px; }
+  .logo { font-size: 1.25rem; }
+  .logo-mark { width: 32px; height: 32px; font-size: 1.05rem; }
+  .nav-cta { padding: 9px 14px; font-size: .8rem; }
+  .burger { width: 40px; height: 40px; }
+  .why-row { grid-template-columns: 1fr; max-width: 340px; margin-inline: auto; }
+  .hero-meta { gap: 14px; flex-direction: row; flex-wrap: wrap; }
+  .bento { gap: 8px; }
+  .b1, .b2, .b3, .b4, .b5, .b6 { min-height: 190px; }
+  .bento-card .shade { padding: 16px; }
+  .fwa { left: 12px; bottom: calc(68px + env(safe-area-inset-bottom, 0px)); width: 48px; height: 48px; }
+  .demo { font-size: .72rem; padding-inline: 42px 12px; }
+  .demo a { width: 100%; text-align: center; }
+  .hero-row { gap: 10px; }
+  .btn { padding: 12px 20px; font-size: .88rem; }
+  .pkg-panel { padding: 28px 18px; }
+  .pkg-list span { font-size: .85rem; padding: 7px 12px; }
+  .rv { padding: 22px 18px; }
+  .loc-info { padding: 22px 18px; }
+  .final h2 { font-size: clamp(1.8rem, 8vw, 2.8rem); }
+  .final-info { font-size: .9rem; gap: 12px 18px; }
+  .mnav { font-size: 1.4rem; gap: 16px; }
 }
+
+@media (max-width: 400px) {
+  .hero h1 { font-size: clamp(1.9rem, 9vw, 2.6rem); }
+  .kicker { font-size: .7rem; letter-spacing: .12em; }
+  .hero-lead { font-size: .95rem; }
+  .meta-item b { font-size: 1.25rem; }
+  .pkg-price { font-size: 3rem; }
+  .why-card { padding: 20px 14px; }
+  .why-card h3 { font-size: 1rem; }
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero { min-height: auto; padding-bottom: 40px; }
+  .hero-content { padding-top: 70px; }
+  .scroll-hint { display: none; }
+  .sec { padding: 50px 5vw; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .marq-track, .chip, .scroll-hint i, .hero-media, .reveal { animation: none; transition: none; }
   .reveal { opacity: 1; transform: none; }
@@ -977,6 +1034,7 @@ footer a:hover { color: var(--gold); }
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 
+  
   const nav = $('#nav');
   const prog = $('#prog');
   const hero = $('.hero');
@@ -990,10 +1048,12 @@ footer a:hover { color: var(--gold); }
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  
   requestAnimationFrame(() => {
     requestAnimationFrame(() => hero.classList.add('ready'));
   });
 
+  
   let ticking = false;
   addEventListener('scroll', () => {
     if (ticking) return;
@@ -1006,12 +1066,14 @@ footer a:hover { color: var(--gold); }
     });
   }, { passive: true });
 
+  
   const mnav = $('#mnav');
   const burger = $('#burger');
   burger.addEventListener('click', () => mnav.classList.toggle('open'));
   $$('#mnav a').forEach(a => a.addEventListener('click', () => mnav.classList.remove('open')));
   document.addEventListener('keydown', e => { if (e.key === 'Escape') mnav.classList.remove('open'); });
 
+  
   const io = new IntersectionObserver((entries) => {
     entries.forEach(e => {
       if (e.isIntersecting) {
@@ -1022,6 +1084,7 @@ footer a:hover { color: var(--gold); }
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
   $$('.reveal').forEach(el => io.observe(el));
 
+  
   const data = {
     half: {
       name: 'نصف يوم (4 ساعات)',
@@ -1048,6 +1111,7 @@ footer a:hover { color: var(--gold); }
   $$('.pkg-switch button').forEach(b => b.addEventListener('click', () => setPkg(b.dataset.k)));
   setPkg('half');
 
+  
   $$('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
       const id = a.getAttribute('href');
@@ -1060,6 +1124,7 @@ footer a:hover { color: var(--gold); }
     });
   });
 
+  
   const demo = $('#demo');
   try { if (localStorage.getItem('brant_cine_pro') === '1') demo.classList.add('hid'); } catch {}
   $('#dx').onclick = () => {
