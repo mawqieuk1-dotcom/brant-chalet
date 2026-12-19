@@ -317,7 +317,6 @@ body::before {
   opacity: .65;
 }
 
-
 .packages {
   padding: 100px 6vw;
   background: var(--sand);
@@ -571,27 +570,77 @@ footer a:hover { color: var(--gold); }
   width: 28px; height: 28px; opacity: .65;
 }
 
+@media (max-width: 1100px) {
+  .journey-steps { padding-inline: 5vw; }
+  .pkg-duo { gap: 14px; }
+}
+
 @media (max-width: 900px) {
   .journey-track { grid-template-columns: 1fr; }
   .journey-visual {
     position: relative;
-    height: 50vh;
-    height: 50svh;
+    height: 48vh;
+    height: 48svh;
+    order: -1;
   }
+  .journey-visual .veil { background: linear-gradient(0deg, transparent 30%, rgba(14,12,10,.2)); }
   .journey-steps {
-    padding: 40px 6vw 80px;
-    gap: 60px;
+    padding: 36px 5vw 70px;
+    gap: 48px;
   }
   .step { opacity: 1; transform: none; max-width: none; }
-  .proof { grid-template-columns: repeat(2, 1fr); gap: 28px; }
-  .pkg-duo { grid-template-columns: 1fr; max-width: 420px; }
-  .voices-grid { grid-template-columns: 1fr; max-width: 400px; }
+  .step-num { font-size: 2.4rem; }
+  .proof { grid-template-columns: repeat(2, 1fr); gap: 24px; padding: 50px 5vw; }
+  .pkg-duo { grid-template-columns: 1fr; max-width: 420px; margin-inline: auto; }
+  .voices-grid { grid-template-columns: 1fr; max-width: 400px; margin-inline: auto; }
+  .intro h1 { font-size: clamp(2.3rem, 8vw, 4rem); }
+  .packages, .voices { padding: 70px 5vw; }
+  .pkg-card { padding: 28px 22px; }
+  .pkg-price { font-size: 2.6rem; }
 }
-@media (max-width: 560px) {
-  .nav { padding-inline: 16px; }
-  .proof { grid-template-columns: 1fr 1fr; }
-  .fwa { left: 14px; width: 48px; height: 48px; }
+
+@media (max-width: 640px) {
+  .nav { padding-inline: 14px; padding-block: 14px; }
+  .logo { font-size: 1.25rem; }
+  .nav-wa { padding: 8px 14px; font-size: .8rem; }
+  .intro { padding: 100px 5vw 60px; }
+  .intro-label { letter-spacing: .18em; font-size: .7rem; margin-bottom: 18px; }
+  .intro-lead { font-size: .98rem; margin-bottom: 28px; }
+  .intro-cta { gap: 10px; }
+  .btn { padding: 12px 22px; font-size: .9rem; }
+  .journey-head { padding: 50px 5vw 28px; }
+  .journey-head h2 { font-size: clamp(1.6rem, 6vw, 2.2rem); }
+  .journey-visual { height: 40vh; height: 40svh; }
+  .step h3 { font-size: 1.35rem; }
+  .step p { font-size: .92rem; }
+  .proof-item b { font-size: clamp(1.5rem, 6vw, 2rem); }
+  .proof-item span { font-size: .78rem; }
+  .pkg-head h2, .voices-head h2 { font-size: clamp(1.6rem, 6vw, 2.2rem); }
+  .voice { padding: 22px 18px; }
+  .close { padding: 70px 5vw; min-height: 60vh; }
+  .close h2 { font-size: clamp(1.8rem, 7vw, 2.8rem); }
+  .close-meta { font-size: .9rem; gap: 12px 20px; }
+  .fwa { left: 12px; bottom: calc(68px + env(safe-area-inset-bottom, 0px)); width: 48px; height: 48px; }
+  .demo { font-size: .72rem; padding-inline: 40px 12px; }
+  .demo a { width: 100%; text-align: center; }
 }
+
+@media (max-width: 400px) {
+  .intro h1 { font-size: clamp(2rem, 10vw, 2.6rem); }
+  .pkg-price { font-size: 2.2rem; }
+  .pkg-card { padding: 24px 16px; }
+  .proof { gap: 16px; }
+  .step-num { font-size: 2rem; }
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .intro { min-height: auto; padding: 70px 5vw 40px; }
+  .scroll-line { display: none; }
+  .journey-visual { height: 55vh; }
+  .journey-steps { gap: 40px; padding-block: 30px 50px; }
+  .close { min-height: auto; padding: 50px 5vw; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .intro-bg, .intro-inner, .scroll-line, .journey-visual img, .step {
     transition: none; animation: none;
@@ -767,7 +816,6 @@ footer a:hover { color: var(--gold); }
   </div>
 </section>
 
-<!-- CLOSE -->
 <section class="close">
   <div class="close-inner">
     <h2>جاهز تحجز؟</h2>
@@ -809,11 +857,13 @@ footer a:hover { color: var(--gold); }
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 
+  
   const intro = $('.intro');
   requestAnimationFrame(() => {
     requestAnimationFrame(() => intro.classList.add('ready'));
   });
 
+  
   const nav = $('#nav');
   const bar = $('#bar');
   const introH = () => intro.offsetHeight;
@@ -830,6 +880,7 @@ footer a:hover { color: var(--gold); }
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  
   const steps = $$('#jSteps .step');
   const imgs = $$('#jVisual img');
 
@@ -864,6 +915,7 @@ footer a:hover { color: var(--gold); }
   }, { passive: true });
   updateJourney();
 
+  
   $$('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
       const id = a.getAttribute('href');
@@ -876,6 +928,7 @@ footer a:hover { color: var(--gold); }
     });
   });
 
+  
   const demo = $('#demo');
   try {
     if (localStorage.getItem('brant_exclusive') === '1') demo.classList.add('hid');
